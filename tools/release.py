@@ -179,6 +179,8 @@ def main():
     ap.add_argument("--no-android", action="store_true", help="skip the Android download")
     ap.add_argument("--use-script-files", action="store_true",
                     help="if Scripts.rxdata and Data/Scripts disagree, use the Data/Scripts files")
+    ap.add_argument("--allow-test-helpers", action="store_true",
+                    help="release even though the Frontier testing Scientists are switched on")
     ap.add_argument("--keep-build", action="store_true", help="keep the build/ folder afterwards (for checking)")
     args = ap.parse_args()
 
@@ -210,6 +212,14 @@ def main():
                 disable_setcontrols(android, ruby)
                 code, out = rx(ruby, "show", os.path.join(pc, "Data", "Scripts.rxdata"), SETCONTROLS_SECTION)
                 print("PC copy:      %s -> %s" % (SETCONTROLS_SECTION, out))
+
+        # The Battle Frontier testing Scientists (020_FrontierDebug.rb) must be off.
+        code, out = rx(ruby, "show", os.path.join(pc, "Data", "Scripts.rxdata"), "FrontierDebug")
+        if code == 0 and re.search(r"ENABLED\s*=\s*true", out) and not args.allow_test_helpers:
+            sys.exit("The Battle Frontier testing Scientists are still switched on.\n"
+                     "Set ENABLED = false near the top of Data/Scripts/022_Plugins/020_FrontierDebug.rb,\n"
+                     "then run this again. (To release with them on anyway, add --allow-test-helpers.)\n"
+                     "Nothing was released.")
 
         step("Building the launcher's update files")
         info = make_release.build_release(version, pc, args.releases_dir, args.replace)

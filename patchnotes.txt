@@ -1,3 +1,43 @@
+# Version 2.0.0 (12/12/2026)
+## New
+- Added the Battle Frontier to the post-game. Players can travel there after defeating the Champion for the first time and then rematching Gale.
+- Added a new post-game story centered around the Battle Frontier.
+- Added a Randomizer mode that players can pick when starting a new game.
+- Added options to change skin, hair, and eye color and the colors of specific clothing pieces, as well as more color options.
+- Added 1 new Mythical Pokémon.
+- Added two new abilities: Poison Lock (prevents a target from fleeing or switching out while poisoned) and Terraform (grants the user a 30% Attack boost in a sandstorm or while a terrain is active).
+- Greninja with Battle Bond can now be encountered in the Azori Terrarium in the same way as Ultra Beasts and Legendary Pokémon.
+- Updated the following Pokémon's abilities to match what they have in Pokémon Champions: Mega Heatran and Mega Tatsugiri.
+- Added Lures, which can be bought in Tulpo City and let players make Pokémon of a specific type spawn more frequently.
+## Balancing
+- Adjusted the abilities of the following Pokémon: Mega Crustle (Hyper Cutter -> Terraform), Mega Phantohm (Inner Focus -> Full Charge), and Toxila and Gilagon (Poison Point -> Poison Lock and Guts -> Poison Point).
+- Blazing Sprint is now a Special Attack that deals Physical damage, and it raises the user's Speed by 1 stage on hit.
+- Adjusted moves, abilities, and effects to match how they work in Pokémon Champions.
+## Other
+- Players can now adjust the speed-up settings mid-battle.
+- Slightly adjusted the Victory Road map so players can loop back through from the end.
+- Made some performance optimizations.
+- Added a healer and a Poké Mart vendor to the front part of the Azori Terrarium.
+- Decreased the price of a few items sold by the vendor in the Ancient Cave.
+- Halved the number of steps needed to hatch eggs.
+- Autosave now happens every 500 steps instead of every 100 steps.
+## Bug Fixes
+- Fixed weather starting abruptly when transitioning between effects.
+- Fixed encounter data errors for specific Pokémon and routes.
+- Fixed Blitz's attack animation being replaced by Thorn Trap's.
+- Fixed Stabilizing Order and Raging Chaos activating on every switch-in rather than just once per battle.
+- Fixed PCs outside of Pokémon Centers displaying the wrong tile when interacted with.
+- Fixed the warps between Route 6 and Jepitur City sending the player to the wrong tile.
+- Fixed some regional variants not evolving into the correct forms.
+- Fixed Ewan's rematch team using the wrong Pokémon.
+- Fixed the Rocky Helmet in Statera Canyon being unobtainable.
+- Fixed some Pokédex, ability, move, and item descriptions overflowing from their text boxes.
+- Fixed some items not appearing in the overworld.
+- Fixed the Iron Tail TM being unobtainable.
+- Fixed the fossil reviver reviving fossils at level 1 if the player initially didn't have room in their party for the revived Pokémon.
+- Fixed a Team Eclipse Grunt in Tarsun City getting in the way of a story event and causing a soft lock.
+- Fixed a few TMs and other items being inaccessible to players who had played older versions of the game and came back
+
 # Version 1.9.2 (10/23/2026)
 ## Balancing
 - Adjusted the trainer AI to switch Pokémon less frequently during battle.
