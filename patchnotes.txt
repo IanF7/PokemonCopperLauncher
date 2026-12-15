@@ -1,3 +1,7 @@
+# Version 2.0.1 (12/15/2026)
+## Bug Fixes
+- Fixed player ending up on wrong tile when leaving the Team Eclipse Hideout Basement
+
 # Version 2.0.0 (12/12/2026)
 ## New
 - Added the Battle Frontier to the post-game. Players can travel there after defeating the Champion for the first time and then rematching Gale.
