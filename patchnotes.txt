@@ -1,3 +1,26 @@
+# Version 2.0.2 (12/18/2026)
+## Balancing
+- Adjusted the stats for the following Pokémon:
+    - Rolil - HP (45 -> 50), Atk (50 -> 70), Sp Atk (40 -> 20), Sp Def (70 -> 60), Spe (55 -> 60)
+    - Rolidozer - Atk (75 -> 100), Sp Atk (55 -> 40), Sp Def (100 -> 90)
+    - Alacruico - HP (106 -> 96), Sp Atk (116 -> 108)
+    - Cypup - Def (35 -> 40), Sp Atk (65 -> 55), Sp Def (35 -> 40)
+    - Cyprowl - Def (53 -> 62), Sp Atk (90 -> 72), Sp Def (53 -> 62)
+    - Deceptjinn - Atk (59 -> 64)
+    - Chupacarno - Atk (116 -> 114), Def (64 -> 62), Sp Atk (75 -> 66), Sp Def (64 -> 62)
+    - Toxila - Sp Atk (60 -> 65)
+    - Gilagon - Sp Atk (80 -> 85)
+    - Azorian Bouffalant - Atk (75 -> 125), Def (100 -> 90), Sp Atk (60 -> 35), Sp Def (110 -> 90), Spe (50 -> 55)
+- Changed Alacruico's ability from Long Reach to Opportunist
+- Reduced the level of all floor leaders in the Battle Labyrinth by 1 and reduced Labyrinth Brain Daedric's Pokémon from level 70 to 65
+- Adjusted how much money major trainers give out as rewards to make getting money easier
+- Increased the BP rewards for all of the Battle Frontier facilities
+## Other
+- Decreased the cost of the Medium IV candy from 8 to 5 BP, the Small IV candy from 2 to 1 BP, and the Sour IV candy from 5 to 3 BP
+- Decreased the cost of the Poké Ball changer from 10 BP to 5 BP
+- Fixed a few more typos
+- Losing a battle against one of the main story legendary/mythical Pokémon will no longer cause the player to lose money
+
 # Version 2.0.1 (12/15/2026)
 ## Bug Fixes
 - Fixed player ending up on wrong tile when leaving the Team Eclipse Hideout Basement
