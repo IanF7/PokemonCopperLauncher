@@ -1,3 +1,10 @@
+# Version 2.0.3 (12/23/2026)
+## Bug Fixes
+- Fixed the door to the Champion being open if the player had defeated 4 total Elite 4 members between attempts.
+- Fixed Nature Mints not being the correct price (were 20 are now 2,000).
+- The Penetun City Gym's encounters are now no longer randomized to make sure it's beatable.
+- When moves are randomized, Pokémon that evolve through learning or using a move now evolve either at the level they normally learn the move, or another later level if it is learned too early (except for Sylveon which evolves with a Shiny Stone).
+
 # Version 2.0.2 (12/18/2026)
 ## Balancing
 - Adjusted the stats for the following Pokémon:
