@@ -1,3 +1,7 @@
+# Version 2.0.5 (12/27/2026)
+## Bug Fixes
+- Fixed Paralyzing, Freezing, or putting a Pokémon to Sleep, and then causing them to be flinched, hit themselves in confusion, or being infatuated causing their status condition to be reset and crash the game.
+
 # Version 2.0.4 (12/27/2026)
 ## Bug Fixes
 - Fixed Autosave causing crashes on Android version
