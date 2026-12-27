@@ -1,3 +1,8 @@
+# Version 2.0.4 (12/27/2026)
+## Bug Fixes
+- Fixed Autosave causing crashes on Android version
+- Fixed player appearing to be in Resec Town on town map when on Route 17
+
 # Version 2.0.3 (12/23/2026)
 ## Bug Fixes
 - Fixed the door to the Champion being open if the player had defeated 4 total Elite 4 members between attempts.
